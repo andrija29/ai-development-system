@@ -24,7 +24,7 @@ TBD
 
 ## Mobile
 
-<!-- Expo/React Native version, routing, state, server-state, forms, validation, and styling. Remove this section if no mobile app exists. -->
+<!-- Expo/React Native version, target platforms (Android, iOS, web), routing, state, server-state, forms, validation, and styling. OTA updates: update URL, runtime-version policy, and release-channel strategy, or `TBD`. Remove this section if no mobile app exists. -->
 
 ## Infrastructure
 
